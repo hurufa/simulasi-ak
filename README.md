@@ -1,5 +1,7 @@
 # Simulasi AK Dosen
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25288260.svg)](https://doi.org/10.5281/zenodo.25288260)
+
 Alat perencanaan kenaikan jabatan akademik dosen berdasarkan **Kepmendiktisaintek No. 39/M/KEP/2026**.
 Dipakai oleh dosen mana pun (PNS, PTN BH, PTS), dari Asisten Ahli sampai Profesor, termasuk jalur dua jenjang.
 
@@ -25,7 +27,7 @@ Dipakai oleh dosen mana pun (PNS, PTN BH, PTS), dari Asisten Ahli sampai Profeso
   jenjang di bawahnya menjadi jabatan saat ini.
 - Tombol ⓘ di 16 tempat membuka penjelasan singkat di bawah label, dengan tautan ke entri juknis yang
   relevan. Tidak bergantung pada hover, jadi berfungsi di layar sentuh dan keyboard (Esc menutup).
-- Panduan langkah awal (5 langkah) muncul setelah *Mulai dari kosong* dan bisa dibuka lagi lewat tombol
+- Panduan langkah awal (7 langkah) muncul setelah *Mulai dari kosong* dan bisa dibuka lagi lewat tombol
   *Panduan langkah awal*. Kartunya tidak menutup halaman, jadi isian tetap bisa diisi sambil mengikuti panduan.
 - Laporan PDF lewat dialog cetak peramban (Simpan sebagai PDF). Teks di PDF tetap bisa dipilih dan dicari.
   Di pratinjau Claude Artifact dialog cetak diblokir; di situs biasa berfungsi.
@@ -50,7 +52,7 @@ Dipakai oleh dosen mana pun (PNS, PTN BH, PTS), dari Asisten Ahli sampai Profeso
 
 ```
 index.html          markup saja, tanpa skrip/gaya inline (siap CSP ketat)
-css/styles.css      gaya; design system Professional (bergside/awesome-design-skills), tema terang saja,
+css/styles.css      gaya; design system Professional (bergside/awesome-design-skills), tema terang dan gelap,
                     termasuk gaya cetak A4 untuk laporan PDF
 js/theme.js         tema terang/gelap, dimuat di <head> agar tidak berkedip
 js/rules.js         data aturan juknis (angka + rujukan tabel). Ubah di sini bila juknis direvisi.
