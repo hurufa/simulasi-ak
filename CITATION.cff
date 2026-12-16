@@ -1,0 +1,14 @@
+# Metadata sitasi Simulasi AK Dosen (dibaca GitHub dan Zenodo).
+# Cara pakai: letakkan di akar repo sebelum membuat release.
+cff-version: 1.2.0
+message: "Jika memakai aplikasi ini, mohon sitasi sebagai berikut."
+title: "Simulasi AK Dosen"
+type: software
+authors:
+  - given-names: "Rizky Aditya"
+    family-names: "Nugroho"
+    affiliation: "Universitas Nahdlatul Ulama Sidoarjo"
+version: "1.7.2"
+date-released: "2026-10-30"
+license: MIT
+url: "https://hurufa.github.io/simulasi-ak/"
